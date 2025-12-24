@@ -111,5 +111,5 @@ Elements (including pages) use TextMeshPro, which has rich text enabled. This me
 // Make a page and set its rich text color to red
 Page myPage = Page.Root.CreatePage("<color=#FF0000>My Page</color>", Color.white);
 // Similarly, do more crazy rich text stuff
-myPage.CreateFunction("Rotated <rotate=-15>text!</rotate>)
+myPage.CreateFunction("Rotated <rotate=-15>text!</rotate>", Color.white, null);
 ```
