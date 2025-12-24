@@ -103,3 +103,13 @@ private void DeleteDataDialog()
 
 myPage.CreateFunction("Delete Data", Color.red, DeleteDataDialog);
 ```
+# Rich Text
+Elements (including pages) use TextMeshPro, which has rich text enabled. This means you can do in-line customization of your strings, which provide more flexibility over BoneMenu's limited options.
+
+> NOTE: You do not need to assign a color through an argument. Just keep it as ``Color.white``.
+```cs
+// Make a page and set its rich text color to red
+Page myPage = Page.Root.CreatePage("<color=#FF0000>My Page</color>", Color.white);
+// Similarly, do more crazy rich text stuff
+myPage.CreateFunction("Rotated <rotate=-15>text!</rotate>)
+```
