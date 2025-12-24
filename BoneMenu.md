@@ -18,7 +18,7 @@ The above code will create a page with max capacity of 8. This means that if you
 
 ## Logos
 Pages can use a custom logo defined from an **asset bundle**.
-> To learn about how to load assets from bundles with BoneLib, see [this page](url).
+> To learn about how to load assets from bundles with BoneLib, see [this page](https://github.com/yowchap/BoneLib/wiki/Bundles).
 
 ```cs
 Texture2D logo = MyMod.Assets.Logo;
@@ -28,7 +28,7 @@ myPage.Logo = logo;
 
 ## Backgrounds
 Likewise with the logos, pages can also use custom background textures loaded from an **asset bundle**.
-> To learn about how to load assets from bundles with BoneLib, see [this page](url).
+> To learn about how to load assets from bundles with BoneLib, see [this page](https://github.com/yowchap/BoneLib/wiki/Bundles).
 
 ```cs
 Texture2D background = MyMod.Assets.Background;
