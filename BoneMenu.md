@@ -1,4 +1,4 @@
-BoneMenu allows developers to set up a basic menu for their mods, which allows them to configure user-specific settings or to make things happen.
+BoneMenu allows developers to set up a basic menu for their mods, which allows them to configure user-specific settings or make things happen.
 
 # Creating a menu
 ## Pages
