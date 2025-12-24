@@ -43,7 +43,7 @@ myPage.Background = background;
 ```cs
 myPage.CreateFunction("My Function", Color.white, () => { Main.Logger.Log("Hello from My Function!"); });
 ```
-### Float & Int Elements
+## Float & Int Elements
 **Float and integer elements** provide a way to control values through your menu. This element has many uses: controlling volume, setting the scale of text, or the color of an object!
 
 These elements have three important values:
